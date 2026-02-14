@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How Catena Works - Catena Labs Handbook</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+
+<body class="topic-page">
+  <header class="topbar">
+    <div class="container-fluid px-4 d-flex align-items-center justify-content-between">
+      <a class="topic-topbar-link" href="../index.html">&larr; Back to Handbook</a>
+      <div class="handbook-name">Catena Labs Handbook</div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="page__bg" aria-hidden="true"></div>
+    <div class="page__overlay" aria-hidden="true"></div>
+
+    <div class="container page__content">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-10 col-xl-8">
+          <div class="section-divider my-3"></div>
+          <h1 class="page__title">How Catena Works</h1>
+          <p class="page__subtitle">Architecture overview: agent identity &rarr; transaction flow &rarr; settlement.</p>
+
+          <div class="topic-card topic-card--content mt-4" style="margin-bottom: 0;">
+            <div class="topic-card__title">Topic 4</div>
+            <div class="topic-content">
+              <div class="topic-section">
+                <div class="topic-section__title">How Catena Works</div>
+                <p class="topic-text">Catena is built as a financial system for AI agents.</p>
+                <p class="topic-text">It lets agents move money safely by following a clear flow: agent identity &rarr;
+                  transaction flow &rarr; settlement.</p>
+                <p class="topic-text">Each step is designed to keep humans in control while allowing agents to act fast.
+                </p>
+              </div>
+
+              <div class="topic-section">
+                <div class="topic-section__title">1. Agent Identity (Who is acting)</div>
+                <p class="topic-text">Before an agent can touch money, Catena first answers one question: &ldquo;Who is
+                  this agent?&rdquo;</p>
+                <p class="topic-text">What happens here</p>
+                <div class="arrow-box">
+                  <ul class="arrow-list">
+                    <li>Every AI agent is registered in Catena</li>
+                    <li>The agent gets a unique identity</li>
+                    <li>It is linked to a human or organization</li>
+                    <li>Its permissions and limits are defined</li>
+                  </ul>
+                </div>
+                <p class="topic-text">This identity includes:</p>
+                <div class="arrow-box">
+                  <ul class="arrow-list">
+                    <li>What the agent is allowed to do</li>
+                    <li>How much it can spend</li>
+                    <li>Who it can pay</li>
+                    <li>When it can act</li>
+                  </ul>
+                </div>
+                <p class="topic-text">Without this step, nothing else can happen.</p>
+                <p class="topic-text">Why this matters</p>
+                <p class="topic-text">This ensures:</p>
+                <div class="arrow-box">
+                  <ul class="arrow-list">
+                    <li>No anonymous agents</li>
+                    <li>No shared access</li>
+                    <li>Clear responsibility</li>
+                  </ul>
+                </div>
+                <p class="topic-text">Every action can always be traced back.</p>
+              </div>
+
+              <div class="topic-section">
+                <div class="topic-section__title">2. Transaction Flow (How money moves)</div>
+                <p class="topic-text">Once an agent has identity and rules, it can start operating.</p>
+                <p class="topic-text">What happens here</p>
+                <p class="topic-text">When an agent wants to make a payment:</p>
+                <div class="arrow-box">
+                  <ul class="arrow-list">
+                    <li>The agent requests a transaction</li>
+                    <li>Catena checks the agent&rsquo;s rules</li>
+                    <li>Catena confirms the payment is allowed</li>
+                    <li>The transaction is approved automatically</li>
+                  </ul>
+                </div>
+                <p class="topic-text">If the payment breaks any rule:</p>
+                <div class="arrow-box">
+                  <ul class="arrow-list">
+                    <li>It is blocked instantly</li>
+                    <li>No money moves</li>
+                  </ul>
+                </div>
+                <p class="topic-text">Why this matters</p>
+                <p class="topic-text">This creates:</p>
+                <div class="arrow-box">
+                  <ul class="arrow-list">
+                    <li>Real time payments</li>
+                    <li>No manual approvals</li>
+                    <li>Built in safety</li>
+                  </ul>
+                </div>
+                <p class="topic-text">Agents can act fast, but never outside their limits.</p>
+              </div>
+
+              <div class="topic-section">
+                <div class="topic-section__title">3. Settlement (Where money ends up)</div>
+                <p class="topic-text">Settlement is the final step where money actually changes hands.</p>
+                <p class="topic-text">What happens here</p>
+                <div class="arrow-box">
+                  <ul class="arrow-list">
+                    <li>Approved transactions are settled instantly</li>
+                    <li>Funds move from secure custody to the recipient</li>
+                    <li>Records are written permanently</li>
+                  </ul>
+                </div>
+                <p class="topic-text">This works:</p>
+                <div class="arrow-box">
+                  <ul class="arrow-list">
+                    <li>Across agents</li>
+                    <li>Across services</li>
+                    <li>Across borders</li>
+                  </ul>
+                </div>
+                <p class="topic-text">Why this matters</p>
+                <p class="topic-text">Settlement ensures:</p>
+                <div class="arrow-box">
+                  <ul class="arrow-list">
+                    <li>Payments actually complete</li>
+                    <li>No confusion about balances</li>
+                    <li>Full transparency</li>
+                  </ul>
+                </div>
+                <p class="topic-text">Everyone can see what happened and when.</p>
+              </div>
+
+              <div class="topic-section">
+                <div class="topic-section__title">What makes this different from traditional finance</div>
+                <p class="topic-text">Traditional finance:</p>
+                <div class="arrow-box">
+                  <ul class="arrow-list">
+                    <li>Checks identity late</li>
+                    <li>Reviews payments manually</li>
+                    <li>Settles slowly</li>
+                  </ul>
+                </div>
+                <p class="topic-text">Catena:</p>
+                <div class="arrow-box">
+                  <ul class="arrow-list">
+                    <li>Checks identity first</li>
+                    <li>Enforces rules automatically</li>
+                    <li>Settles at machine speed</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="topic-section">
+                <div class="topic-section__title">Simple end to end example</div>
+                <div class="arrow-box">
+                  <ul class="arrow-list">
+                    <li>A human creates an AI agent and sets limits</li>
+                    <li>Catena gives the agent an identity</li>
+                    <li>The agent requests a payment</li>
+                    <li>Catena checks rules instantly</li>
+                    <li>Payment settles immediately</li>
+                    <li>Everything is recorded</li>
+                  </ul>
+                </div>
+                <p class="topic-text">No waiting. No guessing. No chaos.</p>
+                <p class="topic-text">Catena works by first knowing who the agent is, then controlling how it can move
+                  money, and finally settling payments instantly and safely all under human defined rules.</p>
+              </div>
+
+              <div class="topic-section">
+                <img class="topic-image" src="../assets/images/t4.jpg" alt="How Catena Works" />
+              </div>
+            </div>
+          </div>
+
+          <div class="topic-nav">
+            <a href="topic-3.html">&larr; Core Concepts</a>
+            <a href="topic-5.html">Simulation &amp; Training Pipeline &rarr;</a>
+          </div>
+          <div class="section-divider mt-3"></div>
+        </div>
+      </div>
+
+      <footer class="footer mt-5">
+        <div class="footer__note">Catena Labs Handbook</div>
+      </footer>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
